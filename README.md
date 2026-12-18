@@ -8,7 +8,7 @@
 
 RollCoder ist ein MIDI-Editor als Plugin (CLAP und VST3) und in der Testphase (geschlossene Alpha). Als Tester anmelden kannst du dich auf <https://rollcoder.app>; später gibt es dort auch den Download.
 
-Während der geschlossenen Alpha schreiben hier nur eingeladene Tester. Lesen kann jeder.
+Jeder mit GitHub-Konto kann Fehler melden; Tester der geschlossenen Alpha bitte mit dem Block aus „Info kopieren“.
 
 ### Einen Fehler melden
 
@@ -28,7 +28,7 @@ Das gilt auch für Anhänge wie Projekte, Logs und Screenshots. Enthält ein Pro
 
 RollCoder is a MIDI editor plugin (CLAP and VST3), currently in testing (closed alpha). You can sign up as a tester at <https://rollcoder.app>; the download will be available there later.
 
-During the closed alpha, only invited testers can post here. Everyone can read.
+Anyone with a GitHub account can report bugs; testers of the closed alpha, please include the block from “Copy info”.
 
 ### Reporting a bug
 

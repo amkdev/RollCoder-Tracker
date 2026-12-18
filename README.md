@@ -20,7 +20,7 @@ Ideen und Fragen gehören in die [Discussions](https://github.com/amkdev/RollCod
 
 ### Alles hier ist öffentlich
 
-Das gilt auch für Anhänge wie Projekte, Logs und Screenshots. Enthält ein Projekt etwas Privates, schick es lieber per Mail. Die Adresse steht auf <https://rollcoder.app>.
+Das gilt auch für Anhänge wie Projekte, Logs und Screenshots. Enthält ein Projekt etwas Privates, schick es lieber per Mail an <note@rollcoder.app>.
 
 ## English
 
@@ -40,4 +40,4 @@ Ideas and questions belong in the [discussions](https://github.com/amkdev/RollCo
 
 ### Everything here is public
 
-That includes attachments such as projects, logs and screenshots. If a project contains anything private, please send it by email instead. You will find the address at <https://rollcoder.app>.
+That includes attachments such as projects, logs and screenshots. If a project contains anything private, please send it by email to <note@rollcoder.app> instead.

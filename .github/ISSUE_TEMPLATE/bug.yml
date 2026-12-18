@@ -5,8 +5,8 @@ body:
   - type: markdown
     attributes:
       value: |
-        **Alles hier ist öffentlich, auch Anhänge.** Privates bitte per Mail, Adresse auf https://rollcoder.app.
-        **Everything here is public, including attachments.** Please send anything private by email, address at https://rollcoder.app.
+        **Alles hier ist öffentlich, auch Anhänge.** Privates bitte per Mail: note@rollcoder.app
+        **Everything here is public, including attachments.** Please send anything private by email: note@rollcoder.app
 
         Deutsch oder Englisch, wie du magst. / German or English, whichever you prefer.
   - type: textarea

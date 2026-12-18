@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Idee / Idea
+    url: https://github.com/amkdev/RollCoder-Tracker/discussions/categories/ideas
+    about: Vorschläge für RollCoder. / Suggestions for RollCoder.
+  - name: Frage / Question
+    url: https://github.com/amkdev/RollCoder-Tracker/discussions/categories/q-a
+    about: Fragen zur Bedienung und zum Testen. / Questions about using and testing RollCoder.
+  - name: rollcoder.app
+    url: https://rollcoder.app
+    about: Das Plugin selbst, Anmeldung als Tester und Kontakt. / The plugin itself, tester sign-up and contact.

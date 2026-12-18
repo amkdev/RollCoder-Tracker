@@ -1,0 +1,72 @@
+name: Fehler / Bug
+description: Etwas in RollCoder funktioniert nicht richtig. / Something in RollCoder does not work correctly.
+labels: [triage]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Alles hier ist öffentlich, auch Anhänge.** Privates bitte per Mail, Adresse auf https://rollcoder.app.
+        **Everything here is public, including attachments.** Please send anything private by email, address at https://rollcoder.app.
+
+        Deutsch oder Englisch, wie du magst. / German or English, whichever you prefer.
+  - type: textarea
+    id: info
+    attributes:
+      label: Info kopieren / Copy info
+      description: |
+        Im Plugin unten rechts auf die Versionsnummer klicken, dann „Info kopieren“, hier einfügen.
+        In the plugin, click the version number at the bottom right, then “Copy info”, and paste it here.
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: host
+    attributes:
+      label: Host und Version / Host and version
+      placeholder: Bitwig Studio 6.1.10
+    validations:
+      required: true
+  - type: dropdown
+    id: format
+    attributes:
+      label: Format
+      options:
+        - CLAP
+        - VST3
+        - CLAP + VST3
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Schritte / Steps
+      description: Was muss man tun, damit der Fehler auftritt? / What do you do to make the bug happen?
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Erwartet / Expected
+      description: Was hätte passieren sollen? / What should have happened?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Passiert / Actual
+      description: Was ist stattdessen passiert? / What happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Anhänge / Attachments (optional)
+      description: |
+        Dateien hierher ziehen: Screenshot, Projekt (als ZIP), `editor.log` aus `~/Library/Logs/RollCoder/` (falls vorhanden). **Anhänge sind öffentlich.**
+        Drag files here: screenshot, project (as a ZIP), `editor.log` from `~/Library/Logs/RollCoder/` (if it exists). **Attachments are public.**
+    validations:
+      required: false

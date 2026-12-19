@@ -1,10 +1,17 @@
-# RollCoder-Tracker
+<p align="center">
+  <a href="https://rollcoder.app"><img src="images/logo.png" alt="RollCoder" width="420"></a>
+</p>
+<h1 align="center">Fehler & Ideen / Bugs & Ideas</h1>
 
 [Deutsch](#deutsch) · [English](#english)
 
+<p align="center">
+  <img src="images/screenshot.webp" alt="RollCoder: tracker view on the left, piano roll on the right" width="800">
+</p>
+
 ## Deutsch
 
-**Das hier ist der Bugtracker, nicht das Plugin.** In diesem Repository liegt kein Quellcode und kein Download.
+**Das hier ist RollCoder's Bug-Tracker 😉, nicht das Repo des Plugin.** In diesem Repository liegt kein Quellcode und kein Download.
 
 RollCoder ist ein MIDI-Editor als Plugin (CLAP und VST3) und in der Testphase (geschlossene Alpha). Als Tester anmelden kannst du dich auf <https://rollcoder.app>; später gibt es dort auch den Download.
 
@@ -24,7 +31,7 @@ Das gilt auch für Anhänge wie Projekte, Logs und Screenshots. Enthält ein Pro
 
 ## English
 
-**This is the bug tracker, not the plugin.** This repository contains no source code and no download.
+**This is RollCoder's bug tracker 😉, not the plugin's repository.** There is no source code or download available in this repository.
 
 RollCoder is a MIDI editor plugin (CLAP and VST3), currently in testing (closed alpha). You can sign up as a tester at <https://rollcoder.app>; the download will be available there later.
 
